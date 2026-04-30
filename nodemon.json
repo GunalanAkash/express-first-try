@@ -1,0 +1,6 @@
+{
+    "watch": ["./src/"],
+    "ext": ".js,html",
+    "exec": "node ./src/index.js"
+}
+
